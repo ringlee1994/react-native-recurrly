@@ -14,7 +14,7 @@ export const formatCurrency = (value: number, currency = "USD"): string => {
     }).format(value);
   } catch {
     // Intl throws a RangeError for an invalid currency code, e.g. "ABCD".
-    return `$${value.toFixed(2)}`;
+    return value.toFixed(2);
   }
 };
 
